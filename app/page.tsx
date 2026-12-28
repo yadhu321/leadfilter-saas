@@ -16,7 +16,7 @@ import {
 } from 'lucide-react';
 
 // ⚠️ Ivide ningalude WhatsApp number country code-ode (91) kodukkuka
-const WHATSAPP_NUMBER = '919292060326';
+const WHATSAPP_NUMBER = '919876543210';
 
 export default function HomePage() {
   const [billing, setBilling] = useState<'monthly' | 'yearly'>('monthly');
@@ -380,7 +380,7 @@ export default function HomePage() {
 
       {/* Footer */}
       <footer className="border-t border-slate-800/80 px-4 py-8 text-center text-sm text-slate-500">
-        <p>© {new Date().getFullYear()} LeadFilter. Built for high-converting ad campaigns.</p>
+        <p>© 2026 LeadFilter. Built for high-converting ad campaigns.</p>
       </footer>
     </div>
   );
