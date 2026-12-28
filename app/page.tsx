@@ -16,7 +16,7 @@ import {
 } from 'lucide-react';
 
 // ⚠️ Ivide ningalude WhatsApp number country code-ode (91) kodukkuka
-const WHATSAPP_NUMBER = '919876543210';
+const WHATSAPP_NUMBER = '919292060326';
 
 export default function HomePage() {
   const [billing, setBilling] = useState<'monthly' | 'yearly'>('monthly');
